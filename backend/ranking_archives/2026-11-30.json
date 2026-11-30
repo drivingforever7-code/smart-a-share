@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-11-30",
+  "captured_at": "2026-11-30T20:23:01.012457+00:00",
+  "items": [
+    {
+      "discovery_date": "2026-11-30",
+      "mode": "short",
+      "rank": 1,
+      "code": "300628",
+      "name": "亿联网络",
+      "industry": null,
+      "discovery_price": 44.32,
+      "discovery_score": 69.6,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 1.46，成交活跃",
+        "上涨动能较强且未明显过热"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-11-30",
+      "mode": "short",
+      "rank": 2,
+      "code": "601811",
+      "name": "新华文轩",
+      "industry": null,
+      "discovery_price": 15.55,
+      "discovery_score": 68.5,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "量比 2.33，成交活跃",
+        "接近阶段新高，存在突破特征",
+        "当前规则风险可控"
+      ],
+      "risks": [
+        "日内振幅较大，止损空间需要放宽"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-11-30",
+      "mode": "short",
+      "rank": 3,
+      "code": "000400",
+      "name": "许继电气",
+      "industry": null,
+      "discovery_price": 26.85,
+      "discovery_score": 67.6,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 2.01，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-11-30",
+      "mode": "swing",
+      "rank": 1,
+      "code": "000690",
+      "name": "宝新能源",
+      "industry": null,
+      "discovery_price": 5.78,
+      "discovery_score": 72.1,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 13.10、PB 0.97，估值相对温和",
+        "中期风险未见明显异常",
+        "成交活跃且量价结构较健康"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-11-30",
+      "mode": "swing",
+      "rank": 2,
+      "code": "001246",
+      "name": "力勤资源",
+      "industry": null,
+      "discovery_price": 26.6,
+      "discovery_score": 71.0,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 11.12、PB 2.59，估值相对温和",
+        "中期风险未见明显异常",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-11-30",
+      "mode": "swing",
+      "rank": 3,
+      "code": "001872",
+      "name": "招商港口",
+      "industry": null,
+      "discovery_price": 27.19,
+      "discovery_score": 70.8,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 13.57、PB 1.03，估值相对温和",
+        "中期风险未见明显异常",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    }
+  ]
+}
