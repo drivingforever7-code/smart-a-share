@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-01",
+  "captured_at": "2026-12-01T11:01:19.492075+00:00",
+  "items": [
+    {
+      "discovery_date": "2026-12-01",
+      "mode": "short",
+      "rank": 1,
+      "code": "300695",
+      "name": "兆丰股份",
+      "industry": null,
+      "discovery_price": 68.8,
+      "discovery_score": 67.0,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "量比 2.59，成交活跃",
+        "接近阶段新高，存在突破特征",
+        "依据盘中和阶段涨幅估算，打开详情后补充均线"
+      ],
+      "risks": [
+        "当日涨幅较大，存在追高回落风险",
+        "日内振幅较大，止损空间需要放宽"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    },
+    {
+      "discovery_date": "2026-12-01",
+      "mode": "short",
+      "rank": 2,
+      "code": "300224",
+      "name": "正海磁材",
+      "industry": null,
+      "discovery_price": 13.45,
+      "discovery_score": 65.4,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "量比 2.54，成交活跃",
+        "接近阶段新高，存在突破特征",
+        "当前规则风险可控"
+      ],
+      "risks": [
+        "日内振幅较大，止损空间需要放宽"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    },
+    {
+      "discovery_date": "2026-12-01",
+      "mode": "short",
+      "rank": 3,
+      "code": "300122",
+      "name": "智飞生物",
+      "industry": null,
+      "discovery_price": 14.74,
+      "discovery_score": 65.2,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 2.12，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    },
+    {
+      "discovery_date": "2026-12-01",
+      "mode": "swing",
+      "rank": 1,
+      "code": "001246",
+      "name": "力勤资源",
+      "industry": null,
+      "discovery_price": 26.41,
+      "discovery_score": 70.6,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 11.04、PB 2.57，估值相对温和",
+        "中期风险未见明显异常",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    },
+    {
+      "discovery_date": "2026-12-01",
+      "mode": "swing",
+      "rank": 2,
+      "code": "000690",
+      "name": "宝新能源",
+      "industry": null,
+      "discovery_price": 5.82,
+      "discovery_score": 70.4,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 13.19、PB 0.98，估值相对温和",
+        "中期风险未见明显异常",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    },
+    {
+      "discovery_date": "2026-12-01",
+      "mode": "swing",
+      "rank": 3,
+      "code": "600177",
+      "name": "雅戈尔",
+      "industry": null,
+      "discovery_price": 9.24,
+      "discovery_score": 70.0,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 13.44、PB 0.99，估值相对温和",
+        "中期风险未见明显异常",
+        "成交活跃且量价结构较健康"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    }
+  ]
+}
