@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-02",
+  "captured_at": "2026-12-02T17:37:29.977346+00:00",
+  "items": [
+    {
+      "discovery_date": "2026-12-02",
+      "mode": "short",
+      "rank": 1,
+      "code": "603009",
+      "name": "北特科技",
+      "industry": null,
+      "discovery_price": 56.22,
+      "discovery_score": 67.1,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 1.88，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-02",
+      "mode": "short",
+      "rank": 2,
+      "code": "301316",
+      "name": "慧博云通",
+      "industry": null,
+      "discovery_price": 52.42,
+      "discovery_score": 64.2,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "接近阶段新高，存在突破特征",
+        "依据盘中和阶段涨幅估算，打开详情后补充均线"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-02",
+      "mode": "short",
+      "rank": 3,
+      "code": "301285",
+      "name": "鸿日达",
+      "industry": null,
+      "discovery_price": 100.2,
+      "discovery_score": 64.1,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 1.33，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-02",
+      "mode": "swing",
+      "rank": 1,
+      "code": "300852",
+      "name": "四会富仕",
+      "industry": null,
+      "discovery_price": 58.4,
+      "discovery_score": 70.0,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "中期风险未见明显异常",
+        "阶段涨幅偏强，详情页可补充中期均线",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-02",
+      "mode": "swing",
+      "rank": 2,
+      "code": "000823",
+      "name": "超声电子",
+      "industry": null,
+      "discovery_price": 24.15,
+      "discovery_score": 70.0,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "中期风险未见明显异常",
+        "阶段涨幅偏强，详情页可补充中期均线",
+        "PE 36.26、PB 2.47，估值相对温和"
+      ],
+      "risks": [
+        "换手率偏高，筹码可能不稳定",
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-02",
+      "mode": "swing",
+      "rank": 3,
+      "code": "601811",
+      "name": "新华文轩",
+      "industry": null,
+      "discovery_price": 15.02,
+      "discovery_score": 69.7,
+      "recommendation": "建议观察",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 12.65、PB 1.19，估值相对温和",
+        "中期风险未见明显异常",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    }
+  ]
+}
