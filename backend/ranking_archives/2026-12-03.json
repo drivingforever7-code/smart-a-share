@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-03",
+  "captured_at": "2026-12-03T21:38:18.548667+00:00",
+  "items": [
+    {
+      "discovery_date": "2026-12-03",
+      "mode": "short",
+      "rank": 1,
+      "code": "300530",
+      "name": "领湃科技",
+      "industry": null,
+      "discovery_price": 26.9,
+      "discovery_score": 67.9,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 1.35，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-03",
+      "mode": "short",
+      "rank": 2,
+      "code": "688023",
+      "name": "安恒信息",
+      "industry": null,
+      "discovery_price": 49.49,
+      "discovery_score": 65.9,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "量比 2.12，成交活跃",
+        "接近阶段新高，存在突破特征",
+        "当前规则风险可控"
+      ],
+      "risks": [
+        "日内振幅较大，止损空间需要放宽"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-03",
+      "mode": "short",
+      "rank": 3,
+      "code": "688225",
+      "name": "亚信集团",
+      "industry": null,
+      "discovery_price": 15.43,
+      "discovery_score": 64.2,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "量比 1.75，成交活跃",
+        "接近阶段新高，存在突破特征",
+        "当前规则风险可控"
+      ],
+      "risks": [
+        "日内振幅较大，止损空间需要放宽"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-03",
+      "mode": "swing",
+      "rank": 1,
+      "code": "300852",
+      "name": "四会富仕",
+      "industry": null,
+      "discovery_price": 57.84,
+      "discovery_score": 70.0,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "中期风险未见明显异常",
+        "阶段涨幅偏强，详情页可补充中期均线",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-03",
+      "mode": "swing",
+      "rank": 2,
+      "code": "001246",
+      "name": "力勤资源",
+      "industry": null,
+      "discovery_price": 26.5,
+      "discovery_score": 69.8,
+      "recommendation": "建议观察",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 11.07、PB 2.58，估值相对温和",
+        "中期风险未见明显异常",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-03",
+      "mode": "swing",
+      "rank": 3,
+      "code": "601811",
+      "name": "新华文轩",
+      "industry": null,
+      "discovery_price": 14.88,
+      "discovery_score": 69.6,
+      "recommendation": "建议观察",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 12.53、PB 1.18，估值相对温和",
+        "中期风险未见明显异常",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    }
+  ]
+}
