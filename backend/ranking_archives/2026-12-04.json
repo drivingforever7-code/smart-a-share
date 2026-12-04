@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-04",
+  "captured_at": "2026-12-04T11:08:45.957677+00:00",
+  "items": [
+    {
+      "discovery_date": "2026-12-04",
+      "mode": "short",
+      "rank": 1,
+      "code": "000860",
+      "name": "顺鑫农业",
+      "industry": null,
+      "discovery_price": 11.99,
+      "discovery_score": 67.7,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 2.13，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    },
+    {
+      "discovery_date": "2026-12-04",
+      "mode": "short",
+      "rank": 2,
+      "code": "600993",
+      "name": "马应龙",
+      "industry": null,
+      "discovery_price": 27.19,
+      "discovery_score": 66.6,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 2.28，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    },
+    {
+      "discovery_date": "2026-12-04",
+      "mode": "short",
+      "rank": 3,
+      "code": "600285",
+      "name": "羚锐制药",
+      "industry": null,
+      "discovery_price": 24.6,
+      "discovery_score": 64.8,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 1.43，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    },
+    {
+      "discovery_date": "2026-12-04",
+      "mode": "swing",
+      "rank": 1,
+      "code": "603345",
+      "name": "安井食品",
+      "industry": null,
+      "discovery_price": 92.9,
+      "discovery_score": 70.7,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 19.95、PB 1.99，估值相对温和",
+        "成交活跃且量价结构较健康",
+        "中期风险未见明显异常"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    },
+    {
+      "discovery_date": "2026-12-04",
+      "mode": "swing",
+      "rank": 2,
+      "code": "601328",
+      "name": "交通银行",
+      "industry": null,
+      "discovery_price": 8.96,
+      "discovery_score": 70.1,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 7.93、PB 0.67，估值相对温和",
+        "中期风险未见明显异常",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    },
+    {
+      "discovery_date": "2026-12-04",
+      "mode": "swing",
+      "rank": 3,
+      "code": "603939",
+      "name": "益丰药房",
+      "industry": null,
+      "discovery_price": 26.69,
+      "discovery_score": 69.7,
+      "recommendation": "建议观察",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 17.96、PB 2.73，估值相对温和",
+        "中期风险未见明显异常",
+        "成交活跃且量价结构较健康"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    }
+  ]
+}
