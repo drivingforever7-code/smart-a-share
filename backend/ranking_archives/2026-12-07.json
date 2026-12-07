@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-07",
+  "captured_at": "2026-12-07T20:53:36.048282+00:00",
+  "items": [
+    {
+      "discovery_date": "2026-12-07",
+      "mode": "short",
+      "rank": 1,
+      "code": "600285",
+      "name": "羚锐制药",
+      "industry": null,
+      "discovery_price": 25.5,
+      "discovery_score": 67.5,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 1.98，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-07",
+      "mode": "short",
+      "rank": 2,
+      "code": "600600",
+      "name": "青岛啤酒",
+      "industry": null,
+      "discovery_price": 58.7,
+      "discovery_score": 67.0,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "量比 2.34，成交活跃",
+        "当前规则风险可控",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-07",
+      "mode": "short",
+      "rank": 3,
+      "code": "002093",
+      "name": "国脉科技",
+      "industry": null,
+      "discovery_price": 7.8,
+      "discovery_score": 66.2,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "量比 2.17，成交活跃",
+        "接近阶段新高，存在突破特征",
+        "当前规则风险可控"
+      ],
+      "risks": [
+        "日内振幅较大，止损空间需要放宽"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-07",
+      "mode": "swing",
+      "rank": 1,
+      "code": "600398",
+      "name": "海澜之家",
+      "industry": null,
+      "discovery_price": 6.95,
+      "discovery_score": 72.8,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 16.43、PB 1.99，估值相对温和",
+        "成交活跃且量价结构较健康",
+        "中期风险未见明显异常"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-07",
+      "mode": "swing",
+      "rank": 2,
+      "code": "603345",
+      "name": "安井食品",
+      "industry": null,
+      "discovery_price": 94.54,
+      "discovery_score": 71.2,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "成交活跃且量价结构较健康",
+        "中期风险未见明显异常",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-07",
+      "mode": "swing",
+      "rank": 3,
+      "code": "600177",
+      "name": "雅戈尔",
+      "industry": null,
+      "discovery_price": 9.53,
+      "discovery_score": 70.7,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 13.86、PB 1.02，估值相对温和",
+        "中期风险未见明显异常",
+        "成交活跃且量价结构较健康"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    }
+  ]
+}
