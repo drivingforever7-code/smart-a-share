@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-08",
+  "captured_at": "2026-12-08T20:37:09.757449+00:00",
+  "items": [
+    {
+      "discovery_date": "2026-12-08",
+      "mode": "short",
+      "rank": 1,
+      "code": "600983",
+      "name": "惠而浦",
+      "industry": null,
+      "discovery_price": 9.42,
+      "discovery_score": 68.7,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 3.13，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-08",
+      "mode": "short",
+      "rank": 2,
+      "code": "000536",
+      "name": "华映科技",
+      "industry": null,
+      "discovery_price": 4.49,
+      "discovery_score": 67.7,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "量比 2.70，成交活跃",
+        "上涨动能较强且未明显过热",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [
+        "日内振幅较大，止损空间需要放宽",
+        "换手率偏高，筹码可能不稳定"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-08",
+      "mode": "short",
+      "rank": 3,
+      "code": "603883",
+      "name": "老百姓",
+      "industry": null,
+      "discovery_price": 16.26,
+      "discovery_score": 66.3,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 1.91，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-08",
+      "mode": "swing",
+      "rank": 1,
+      "code": "603939",
+      "name": "益丰药房",
+      "industry": null,
+      "discovery_price": 27.56,
+      "discovery_score": 72.6,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 18.54、PB 2.82，估值相对温和",
+        "成交活跃且量价结构较健康",
+        "中期风险未见明显异常"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-08",
+      "mode": "swing",
+      "rank": 2,
+      "code": "600398",
+      "name": "海澜之家",
+      "industry": null,
+      "discovery_price": 6.96,
+      "discovery_score": 72.0,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 16.46、PB 1.99，估值相对温和",
+        "中期风险未见明显异常",
+        "成交活跃且量价结构较健康"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-08",
+      "mode": "swing",
+      "rank": 3,
+      "code": "603233",
+      "name": "大参林",
+      "industry": null,
+      "discovery_price": 23.0,
+      "discovery_score": 71.8,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "中期风险未见明显异常",
+        "成交活跃且量价结构较健康",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    }
+  ]
+}
