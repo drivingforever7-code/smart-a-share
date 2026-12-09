@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-09",
+  "captured_at": "2026-12-09T22:35:29.096342+00:00",
+  "items": [
+    {
+      "discovery_date": "2026-12-09",
+      "mode": "short",
+      "rank": 1,
+      "code": "603112",
+      "name": "华翔股份",
+      "industry": null,
+      "discovery_price": 19.92,
+      "discovery_score": 67.7,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "量比 2.89，成交活跃",
+        "当前规则风险可控",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-09",
+      "mode": "short",
+      "rank": 2,
+      "code": "605122",
+      "name": "四方新材",
+      "industry": null,
+      "discovery_price": 11.86,
+      "discovery_score": 66.4,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 2.73，成交活跃",
+        "上涨动能较强且未明显过热"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-09",
+      "mode": "short",
+      "rank": 3,
+      "code": "603009",
+      "name": "北特科技",
+      "industry": null,
+      "discovery_price": 69.67,
+      "discovery_score": 66.1,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 1.36，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-09",
+      "mode": "swing",
+      "rank": 1,
+      "code": "603939",
+      "name": "益丰药房",
+      "industry": null,
+      "discovery_price": 27.96,
+      "discovery_score": 73.7,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 18.81、PB 2.86，估值相对温和",
+        "成交活跃且量价结构较健康",
+        "中期风险未见明显异常"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-09",
+      "mode": "swing",
+      "rank": 2,
+      "code": "600566",
+      "name": "济川药业",
+      "industry": null,
+      "discovery_price": 32.15,
+      "discovery_score": 72.2,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 16.32、PB 2.10，估值相对温和",
+        "中期风险未见明显异常",
+        "成交活跃且量价结构较健康"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-09",
+      "mode": "swing",
+      "rank": 3,
+      "code": "603233",
+      "name": "大参林",
+      "industry": null,
+      "discovery_price": 23.67,
+      "discovery_score": 72.2,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "中期风险未见明显异常",
+        "成交活跃且量价结构较健康",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    }
+  ]
+}
