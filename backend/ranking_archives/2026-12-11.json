@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-11",
+  "captured_at": "2026-12-12T00:38:54.660421+00:00",
+  "items": [
+    {
+      "discovery_date": "2026-12-11",
+      "mode": "short",
+      "rank": 1,
+      "code": "002032",
+      "name": "苏 泊 尔",
+      "industry": null,
+      "discovery_price": 56.07,
+      "discovery_score": 73.0,
+      "recommendation": "建议小仓位试买",
+      "confidence": 70.0,
+      "reasons": [
+        "量比 2.74，成交活跃",
+        "当前规则风险可控",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-11",
+      "mode": "short",
+      "rank": 2,
+      "code": "600642",
+      "name": "申能股份",
+      "industry": null,
+      "discovery_price": 9.92,
+      "discovery_score": 72.4,
+      "recommendation": "建议小仓位试买",
+      "confidence": 70.0,
+      "reasons": [
+        "量比 3.64，成交活跃",
+        "当前规则风险可控",
+        "上涨动能较强且未明显过热"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-11",
+      "mode": "short",
+      "rank": 3,
+      "code": "300832",
+      "name": "新产业",
+      "industry": null,
+      "discovery_price": 62.58,
+      "discovery_score": 71.6,
+      "recommendation": "建议小仓位试买",
+      "confidence": 70.0,
+      "reasons": [
+        "量比 2.57，成交活跃",
+        "当前规则风险可控",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-11",
+      "mode": "swing",
+      "rank": 1,
+      "code": "600312",
+      "name": "平高电气",
+      "industry": null,
+      "discovery_price": 24.74,
+      "discovery_score": 73.6,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "成交活跃且量价结构较健康",
+        "中期风险未见明显异常",
+        "阶段涨幅偏强，详情页可补充中期均线"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-11",
+      "mode": "swing",
+      "rank": 2,
+      "code": "600583",
+      "name": "海油工程",
+      "industry": null,
+      "discovery_price": 7.32,
+      "discovery_score": 72.2,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 14.99、PB 1.10，估值相对温和",
+        "成交活跃且量价结构较健康",
+        "中期风险未见明显异常"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-11",
+      "mode": "swing",
+      "rank": 3,
+      "code": "603233",
+      "name": "大参林",
+      "industry": null,
+      "discovery_price": 23.56,
+      "discovery_score": 72.1,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "中期风险未见明显异常",
+        "成交活跃且量价结构较健康",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    }
+  ]
+}
