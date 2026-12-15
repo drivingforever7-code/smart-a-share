@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-14",
+  "captured_at": "2026-12-15T03:51:32.345723+00:00",
+  "items": [
+    {
+      "discovery_date": "2026-12-14",
+      "mode": "short",
+      "rank": 1,
+      "code": "002832",
+      "name": "比音勒芬",
+      "industry": null,
+      "discovery_price": 32.21,
+      "discovery_score": 68.6,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 2.51，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-14",
+      "mode": "short",
+      "rank": 2,
+      "code": "300007",
+      "name": "汉威科技",
+      "industry": null,
+      "discovery_price": 40.43,
+      "discovery_score": 68.4,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "量比 2.27，成交活跃",
+        "当前规则风险可控",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-14",
+      "mode": "short",
+      "rank": 3,
+      "code": "601595",
+      "name": "上海电影",
+      "industry": null,
+      "discovery_price": 31.18,
+      "discovery_score": 68.2,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 1.56，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-14",
+      "mode": "swing",
+      "rank": 1,
+      "code": "002293",
+      "name": "罗莱生活",
+      "industry": null,
+      "discovery_price": 14.34,
+      "discovery_score": 73.0,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 19.54、PB 2.97，估值相对温和",
+        "中期风险未见明显异常",
+        "阶段涨幅偏强，详情页可补充中期均线"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-14",
+      "mode": "swing",
+      "rank": 2,
+      "code": "603889",
+      "name": "新澳股份",
+      "industry": null,
+      "discovery_price": 7.62,
+      "discovery_score": 73.0,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 12.62、PB 1.85，估值相对温和",
+        "中期风险未见明显异常",
+        "成交活跃且量价结构较健康"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-14",
+      "mode": "swing",
+      "rank": 3,
+      "code": "600312",
+      "name": "平高电气",
+      "industry": null,
+      "discovery_price": 25.19,
+      "discovery_score": 72.8,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "中期风险未见明显异常",
+        "阶段涨幅偏强，详情页可补充中期均线",
+        "成交活跃且量价结构较健康"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    }
+  ]
+}
