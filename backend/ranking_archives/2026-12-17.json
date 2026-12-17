@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-17",
+  "captured_at": "2026-12-17T14:39:23.216551+00:00",
+  "items": [
+    {
+      "discovery_date": "2026-12-17",
+      "mode": "short",
+      "rank": 1,
+      "code": "002351",
+      "name": "漫步者",
+      "industry": null,
+      "discovery_price": 12.13,
+      "discovery_score": 68.4,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 2.90，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-17",
+      "mode": "short",
+      "rank": 2,
+      "code": "300539",
+      "name": "横河精密",
+      "industry": null,
+      "discovery_price": 22.02,
+      "discovery_score": 67.6,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 1.49，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-17",
+      "mode": "short",
+      "rank": 3,
+      "code": "603286",
+      "name": "日盈电子",
+      "industry": null,
+      "discovery_price": 61.32,
+      "discovery_score": 67.4,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "量比 1.42，成交活跃",
+        "接近阶段新高，存在突破特征",
+        "当前规则风险可控"
+      ],
+      "risks": [
+        "日内振幅较大，止损空间需要放宽"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-17",
+      "mode": "swing",
+      "rank": 1,
+      "code": "603939",
+      "name": "益丰药房",
+      "industry": null,
+      "discovery_price": 28.29,
+      "discovery_score": 71.4,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 19.04、PB 2.89，估值相对温和",
+        "中期风险未见明显异常",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-17",
+      "mode": "swing",
+      "rank": 2,
+      "code": "920085",
+      "name": "森峰激光",
+      "industry": null,
+      "discovery_price": 23.9,
+      "discovery_score": 71.4,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 16.24、PB 1.97，估值相对温和",
+        "中期风险未见明显异常",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-17",
+      "mode": "swing",
+      "rank": 3,
+      "code": "601900",
+      "name": "南方传媒",
+      "industry": null,
+      "discovery_price": 15.82,
+      "discovery_score": 70.3,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 10.98、PB 1.48，估值相对温和",
+        "中期风险未见明显异常",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    }
+  ]
+}
