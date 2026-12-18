@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-18",
+  "captured_at": "2026-12-18T14:09:20.690907+00:00",
+  "items": [
+    {
+      "discovery_date": "2026-12-18",
+      "mode": "short",
+      "rank": 1,
+      "code": "603727",
+      "name": "博迈科",
+      "industry": null,
+      "discovery_price": 18.59,
+      "discovery_score": 66.7,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 3.17，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）；"
+    },
+    {
+      "discovery_date": "2026-12-18",
+      "mode": "short",
+      "rank": 2,
+      "code": "002526",
+      "name": "山东矿机",
+      "industry": null,
+      "discovery_price": 2.71,
+      "discovery_score": 66.3,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 2.43，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）；"
+    },
+    {
+      "discovery_date": "2026-12-18",
+      "mode": "short",
+      "rank": 3,
+      "code": "300962",
+      "name": "中金辐照",
+      "industry": null,
+      "discovery_price": 13.17,
+      "discovery_score": 65.9,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 2.68，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）；"
+    },
+    {
+      "discovery_date": "2026-12-18",
+      "mode": "swing",
+      "rank": 1,
+      "code": "001872",
+      "name": "招商港口",
+      "industry": null,
+      "discovery_price": 28.29,
+      "discovery_score": 71.7,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 14.12、PB 1.07，估值相对温和",
+        "中期风险未见明显异常",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）；"
+    },
+    {
+      "discovery_date": "2026-12-18",
+      "mode": "swing",
+      "rank": 2,
+      "code": "601083",
+      "name": "锦江航运",
+      "industry": null,
+      "discovery_price": 15.05,
+      "discovery_score": 71.4,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 12.63、PB 2.15，估值相对温和",
+        "中期风险未见明显异常",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）；"
+    },
+    {
+      "discovery_date": "2026-12-18",
+      "mode": "swing",
+      "rank": 3,
+      "code": "603939",
+      "name": "益丰药房",
+      "industry": null,
+      "discovery_price": 28.12,
+      "discovery_score": 70.8,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 18.92、PB 2.87，估值相对温和",
+        "中期风险未见明显异常",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）；"
+    }
+  ]
+}
