@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-23",
+  "captured_at": "2026-12-23T15:01:17.428231+00:00",
+  "items": [
+    {
+      "discovery_date": "2026-12-23",
+      "mode": "short",
+      "rank": 1,
+      "code": "603677",
+      "name": "奇精机械",
+      "industry": null,
+      "discovery_price": 16.09,
+      "discovery_score": 69.3,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "量比 8.50，成交活跃",
+        "上涨动能较强且未明显过热",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [
+        "日内振幅较大，止损空间需要放宽"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    },
+    {
+      "discovery_date": "2026-12-23",
+      "mode": "short",
+      "rank": 2,
+      "code": "688489",
+      "name": "三未信安",
+      "industry": null,
+      "discovery_price": 56.29,
+      "discovery_score": 64.6,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "上涨动能较强且未明显过热",
+        "接近阶段新高，存在突破特征",
+        "当前规则风险可控"
+      ],
+      "risks": [
+        "日内振幅较大，止损空间需要放宽"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    },
+    {
+      "discovery_date": "2026-12-23",
+      "mode": "short",
+      "rank": 3,
+      "code": "001211",
+      "name": "双枪科技",
+      "industry": null,
+      "discovery_price": 29.6,
+      "discovery_score": 64.3,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 2.05，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    },
+    {
+      "discovery_date": "2026-12-23",
+      "mode": "swing",
+      "rank": 1,
+      "code": "601083",
+      "name": "锦江航运",
+      "industry": null,
+      "discovery_price": 15.55,
+      "discovery_score": 74.1,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 13.05、PB 2.22，估值相对温和",
+        "中期风险未见明显异常",
+        "成交活跃且量价结构较健康"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    },
+    {
+      "discovery_date": "2026-12-23",
+      "mode": "swing",
+      "rank": 2,
+      "code": "600428",
+      "name": "中远海特",
+      "industry": null,
+      "discovery_price": 13.43,
+      "discovery_score": 73.1,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 12.01、PB 2.03，估值相对温和",
+        "成交活跃且量价结构较健康",
+        "中期风险未见明显异常"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    },
+    {
+      "discovery_date": "2026-12-23",
+      "mode": "swing",
+      "rank": 3,
+      "code": "600256",
+      "name": "广汇能源",
+      "industry": null,
+      "discovery_price": 8.35,
+      "discovery_score": 71.4,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 17.18、PB 2.02，估值相对温和",
+        "成交活跃且量价结构较健康",
+        "中期风险未见明显异常"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（60 秒缓存）"
+    }
+  ]
+}
