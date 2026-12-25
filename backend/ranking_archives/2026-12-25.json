@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-25",
+  "captured_at": "2026-12-25T14:58:33.251825+00:00",
+  "items": [
+    {
+      "discovery_date": "2026-12-25",
+      "mode": "short",
+      "rank": 1,
+      "code": "603199",
+      "name": "九华旅游",
+      "industry": null,
+      "discovery_price": 36.94,
+      "discovery_score": 67.4,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 2.15，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-25",
+      "mode": "short",
+      "rank": 2,
+      "code": "600285",
+      "name": "羚锐制药",
+      "industry": null,
+      "discovery_price": 26.27,
+      "discovery_score": 66.2,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 1.41，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-25",
+      "mode": "short",
+      "rank": 3,
+      "code": "600201",
+      "name": "生物股份",
+      "industry": null,
+      "discovery_price": 14.93,
+      "discovery_score": 66.0,
+      "recommendation": "建议观察",
+      "confidence": 70.0,
+      "reasons": [
+        "当前规则风险可控",
+        "量比 1.42，成交活跃",
+        "接近阶段新高，存在突破特征"
+      ],
+      "risks": [],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-25",
+      "mode": "swing",
+      "rank": 1,
+      "code": "001872",
+      "name": "招商港口",
+      "industry": null,
+      "discovery_price": 29.0,
+      "discovery_score": 72.6,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 14.47、PB 1.10，估值相对温和",
+        "中期风险未见明显异常",
+        "阶段涨幅偏强，详情页可补充中期均线"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-25",
+      "mode": "swing",
+      "rank": 2,
+      "code": "600256",
+      "name": "XD广汇能",
+      "industry": null,
+      "discovery_price": 8.09,
+      "discovery_score": 72.5,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 16.65、PB 2.06，估值相对温和",
+        "中期风险未见明显异常",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    },
+    {
+      "discovery_date": "2026-12-25",
+      "mode": "swing",
+      "rank": 3,
+      "code": "600428",
+      "name": "中远海特",
+      "industry": null,
+      "discovery_price": 13.77,
+      "discovery_score": 72.2,
+      "recommendation": "建议小仓位试买",
+      "confidence": 60.0,
+      "reasons": [
+        "PE 12.32、PB 2.08，估值相对温和",
+        "中期风险未见明显异常",
+        "价格位置适合继续观察买点"
+      ],
+      "risks": [
+        "财务成长数据尚未补齐，波段评分置信度受限"
+      ],
+      "quote_time": null,
+      "source": "交易日历确认；AKShare / 腾讯证券（备用）"
+    }
+  ]
+}
